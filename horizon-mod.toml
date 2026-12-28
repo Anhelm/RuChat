@@ -1,13 +1,17 @@
-# RuChat manifest вЂ” the mod identity lives only here (Cargo metadata is not mod identity).
+# RuChat manifest - the mod identity lives only here (Cargo metadata is not mod identity).
 id = "ruchat"
 name = "RuChat"
 version = "0.1.0"
-description = "Chat moderation and cosmetics for Horizon: mutes, warnings, spy, prefixes, nick masking, and image prefixes served as an auto-generated resource pack. /ruc commands, permissions via the Horizon permission service (pairs with RuPerms)."
+description = "Chat moderation and cosmetics for Horizon: mutes, warnings, spy, prefixes, nickname masking, and image prefixes as an auto-generated resource pack. /ruc commands, permissions via the Horizon permission service."
 authors = ["Anhelm"]
 license = "MIT"
+license_url = "https://github.com/Anhelm/RuChat/blob/main/LICENSE"
 homepage = "https://github.com/Anhelm/RuChat"
+issues = "https://github.com/Anhelm/RuChat/issues"
+
 api = "0.2"
 side = "both"
+capabilities = ["registries"]
 
 [native]
 game = "26.4.1"
