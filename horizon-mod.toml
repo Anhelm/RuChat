@@ -1,4 +1,4 @@
-# RuChat manifest — the mod identity lives only here (Cargo metadata is not mod identity).
+# RuChat manifest вЂ” the mod identity lives only here (Cargo metadata is not mod identity).
 id = "ruchat"
 name = "RuChat"
 version = "0.1.0"
@@ -7,6 +7,7 @@ authors = ["Anhelm"]
 license = "MIT"
 homepage = "https://github.com/Anhelm/RuChat"
 api = "0.2"
+side = "both"
 
 [native]
 game = "26.4.1"
