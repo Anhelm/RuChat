@@ -1,0 +1,13 @@
+[package]
+name = "ruchat"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Chat moderation and cosmetics for Horizon: mutes, warnings, spy, prefixes, nick masking and generated prefix resource packs"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
