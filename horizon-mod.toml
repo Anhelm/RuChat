@@ -10,7 +10,7 @@ homepage = "https://github.com/Anhelm/RuChat"
 issues = "https://github.com/Anhelm/RuChat/issues"
 
 api = "0.2"
-side = "both"
+side = "server"
 capabilities = ["registries"]
 
 [native]
