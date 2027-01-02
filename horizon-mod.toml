@@ -1,7 +1,7 @@
 # RuChat manifest - the mod identity lives only here (Cargo metadata is not mod identity).
 id = "ruchat"
 name = "RuChat"
-version = "0.1.0"
+version = "0.1.1"
 description = "Chat moderation and cosmetics for Horizon: mutes, warnings, spy, prefixes, nickname masking, and image prefixes as an auto-generated resource pack. /ruc commands, permissions via the Horizon permission service."
 authors = ["Anhelm"]
 license = "MIT"

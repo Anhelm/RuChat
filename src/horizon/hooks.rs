@@ -376,6 +376,14 @@ pub(crate) fn run_mod_command(
 ) -> Flow {
     let invocation: &CommandInvocation = event.command;
     let literals = invocation.literals.clone();
+    // Pass foreign commands through: the chain stops at the first mod that
+    // cancels, so swallowing someone else's `/rup` breaks the other mods.
+    if !matches!(
+        literals.first().map(|s| s.as_str()),
+        Some("ruc") | Some("ruchat")
+    ) {
+        return Flow::Continue;
+    }
     let head = literals.get(1).cloned().unwrap_or_default();
 
     let sender_uuid = match event.source {

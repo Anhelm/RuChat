@@ -1,6 +1,6 @@
 [package]
 name = "ruchat"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 license = "MIT"
 description = "Chat moderation and cosmetics for Horizon: mutes, warnings, spy, prefixes, nick masking and generated prefix resource packs"
